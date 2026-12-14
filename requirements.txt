@@ -1,0 +1,2 @@
+# No third-party Python packages are required.
+# The GUI uses Python's built-in tkinter module.
